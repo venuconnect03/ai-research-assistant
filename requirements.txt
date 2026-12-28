@@ -1,0 +1,8 @@
+google-genai
+tavily-python
+python-dotenv
+langgraph
+langgraph-checkpoint-sqlite
+ollama
+fastapi
+uvicorn
